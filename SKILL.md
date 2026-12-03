@@ -6,6 +6,11 @@ name: douyin-identity
 description: 抖音身份标识数据只读：关键词搜视频/图文、用户/达人搜索、博主作品、作品详情、评论、热榜；可做公域获客/竞品截流（search→comment）与需求挖掘。触发：抖音搜索、搜用户、找达人、找对标账号、获客、线索、截流、高意向、热搜、评论、需求挖掘、痛点、作品详情、博主作品、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin user search、douyin hot、douyin detail、douyin comments。
 license: MIT
 version: 1.5.2
+display_name: "抖音身份标识数据｜账号标识·达人标识·评论者标识·按需取回"
+display_name_en: "Douyin Identity"
+description_zh: "抖音身份标识数据只读技能：关键词搜索返回作品列表并附作者账号标识（sec_uid、昵称、主页链接），用户/达人搜索返回用户列表（sec_uid、昵称、头像、粉丝数与 author_url），评论返回评论文本与评论者标识字段；另支持博主作品、作品详情、实时热榜，输出结构化 JSON，按需取回、不自动更新。用户/达人搜索不支持粉丝量与认证类型筛选。按量 Token 单次最多 10000 条；包月视频搜索/用户搜索/作品最多 30、评论最多 50，超限返回 PLAN_LIMIT。无需登录抖音，不发布、不点赞、不评论。"
+description_en: "Read-only Douyin identity data skill: keyword search returns posts with author account identifiers (sec_uid, nickname, profile URL); user search returns user records with sec_uid, nickname, avatar, follower count and author_url; comment fetch returns comment text and commenter identifier fields. Also supports creator posts, video details and the real-time hot list, all as structured JSON, retrieved on demand with no automatic updates. User search does not filter by follower count or verification type. Pay-as-you-go tokens allow up to 10000 items per call; monthly tokens cap video search, user search and posts at 30 and comments at 50, returning PLAN_LIMIT when exceeded. No Douyin login, no posting, likes or comments."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
